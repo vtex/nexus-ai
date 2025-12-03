@@ -7,7 +7,7 @@ readme = "README.md"
 
 [tool.poetry.dependencies]
 python = ">=3.10,<3.12"
-django = "^4.2.6"
+django = "^4.2.27"
 djangorestframework = "^3.14.0"
 markdown = "^3.5"
 django-filter = "^23.3"
